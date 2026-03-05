@@ -37,7 +37,7 @@ A decentralized event ticketing platform powered by blockchain technology. Creat
 
 ```bash
 # Clone the repository
-git clone https://github.com/jeremiah-eth/TickKet.git
+git clone https://github.com/bartosz0718/web3-ticket-marketplace.git
 cd TickKet
 
 # Install dependencies
@@ -144,7 +144,7 @@ bun run lint
 
 This project is optimized for deployment on [Vercel](https://vercel.com):
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/jeremiah-eth/TickKet)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/bartosz0718/web3-ticket-marketplace)
 
 ## 🤝 Contributing
 
@@ -156,13 +156,13 @@ This project is licensed under the MIT License.
 
 ## 🔗 Links
 
-- [Live Demo](https://tickket.vercel.app)
-- [GitHub Repository](https://github.com/jeremiah-eth/TickKet)
+- [Live Demo](https://web3ticket-event-marketplace.vercel.app)
+- [GitHub Repository](https://github.com/bartosz0718/web3-ticket-marketplace)
 - [Reown Documentation](https://docs.reown.com)
 
 ## 👨‍💻 Author
 
-Built with ❤️ by [Jeremiah](https://github.com/jeremiah-eth)
+Built with ❤️ by [Bartosz](https://github.com/bartosz0718)
 
 ---
 
